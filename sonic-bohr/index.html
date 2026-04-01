@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Drip | Crafted Coffee Experience</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-text">DARK DRIP</div>
+    </div>
+    <div class="cursor"></div>
+    <div class="scroll-progress"></div>
+    
+    <nav class="navbar">
+        <div class="logo">DARK DRIP</div>
+        <ul class="nav-links">
+            <li><a href="#about" class="hover-target">About</a></li>
+            <li><a href="#menu" class="hover-target">Menu</a></li>
+            <li><a href="#experience" class="hover-target">Experience</a></li>
+            <li><a href="#testimonials" class="hover-target">Stories</a></li>
+            <li><a href="#contact" class="hover-target">Contact</a></li>
+        </ul>
+        <button class="nav-btn hover-target">Order Now</button>
+    </nav>
+
+    <!-- Overlay grain -->
+    <div class="grain-overlay"></div>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section class="hero" id="home">
+                <div class="hero-bg">
+                    <img src="images/hero_update.png" alt="Coffee Background" class="hero-img">
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="container hero-content">
+                    <div class="hero-text-wrap">
+                        <h1 class="hero-title">Crafted<br><span>Coffee</span><br>Experience.</h1>
+                    </div>
+                    <p class="hero-subtitle">Elevating every sip with premium beans, artisanal roasting, and a passion for perfection.</p>
+                    <a href="#menu" class="btn primary-btn hover-target">
+                        <span class="btn-text">Explore Menu</span>
+                        <div class="btn-bg"></div>
+                    </a>
+                </div>
+            </section>
+
+            <section class="about" id="about">
+                <div class="container about-grid">
+                    <div class="about-text">
+                        <span class="section-topline">Our Story</span>
+                        <h2 class="section-title">The Art of <br>Fine Coffee.</h2>
+                        <p>We believe that coffee is more than a beverage; it's an experience. Sourced from the finest highland farms, our beans are crafted to perfection, balancing robust flavor with delicate notes.</p>
+                        <a href="#experience" class="link-btn hover-target">Discover our process</a>
+                    </div>
+                    <div class="about-image-wrap">
+                        <div class="about-image-inner">
+                            <img src="images/about_update.png" alt="Pouring Coffee">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu" id="menu">
+                <div class="container">
+                    <div class="menu-header">
+                        <span class="section-topline">Carefully Curated</span>
+                        <h2 class="section-title">Signature Menu.</h2>
+                    </div>
+                </div>
+                <div class="menu-scroll-container">
+                    <div class="menu-track">
+                        <!-- Menu Items -->
+                        <div class="menu-item hover-target" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                            <div class="menu-img-wrap">
+                                <img src="images/latte_update.png" alt="Velvet Latte">
+                                <div class="menu-overlay"></div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Velvet Latte</h3>
+                                <p>Smooth espresso with micro-foamed milk.</p>
+                                <span class="price">₹450</span>
+                            </div>
+                        </div>
+                        <div class="menu-item hover-target" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                            <div class="menu-img-wrap">
+                                <img src="images/pour_update.png" alt="Midnight Pour Over">
+                                <div class="menu-overlay"></div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Midnight Pour</h3>
+                                <p>Single-origin dark roast, slow-dripped.</p>
+                                <span class="price">₹400</span>
+                            </div>
+                        </div>
+                        <div class="menu-item hover-target" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                            <div class="menu-img-wrap">
+                                <img src="images/cappuccino_update.png" alt="Gold Cappuccino">
+                                <div class="menu-overlay"></div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Gold Cappuccino</h3>
+                                <p>Rich espresso, thick foam, dash of cocoa.</p>
+                                <span class="price">₹500</span>
+                            </div>
+                        </div>
+                        <div class="menu-item hover-target" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                            <div class="menu-img-wrap">
+                                <img src="images/espresso_update.png" alt="Classic Espresso">
+                                <div class="menu-overlay"></div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Classic Espresso</h3>
+                                <p>Pure, dense, and intensely flavorful.</p>
+                                <span class="price">₹300</span>
+                            </div>
+                        </div>
+                        <div class="menu-item hover-target" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                            <div class="menu-img-wrap">
+                                <img src="images/coldbrew_update.png" alt="Nitro Cold Brew">
+                                <div class="menu-overlay"></div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Nitro Cold Brew</h3>
+                                <p>Slow-steeped, infused with nitrogen for a creamy finish.</p>
+                                <span class="price">₹480</span>
+                            </div>
+                        </div>
+                        <div class="menu-item hover-target" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                            <div class="menu-img-wrap">
+                                <img src="images/mocha.jpg" alt="Mocha Truffle">
+                                <div class="menu-overlay"></div>
+                            </div>
+                            <div class="menu-info">
+                                <h3>Mocha Truffle</h3>
+                                <p>Espresso intertwined with rich, dark chocolate truffle.</p>
+                                <span class="price">₹550</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="experience" id="experience">
+                <div class="experience-sticky">
+                    <div class="container exp-layout">
+                        <div class="exp-text-col">
+                            <span class="section-topline">The Journey</span>
+                            <h2 class="section-title">From Soil to <br>Your Soul.</h2>
+                            <div class="exp-steps">
+                                <div class="exp-step active" id="step-1">
+                                    <h3>01. The Farm</h3>
+                                    <p>Cultivated in high altitudes, our beans are hand-picked with care by generational farmers.</p>
+                                </div>
+                                <div class="exp-step" id="step-2">
+                                    <h3>02. The Roast</h3>
+                                    <p>Artisanal roasting brings out the nuanced profile, unlocking deep flavors hidden within.</p>
+                                </div>
+                                <div class="exp-step" id="step-3">
+                                    <h3>03. The Cup</h3>
+                                    <p>Expertly brewed by our master baristas. Every cup is a masterpiece waiting to be tasted.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="exp-img-col">
+                            <div class="exp-img-stack">
+                                <img src="images/farm_update.png" alt="Farm" class="exp-img active" id="img-1">
+                                <img src="images/roast_update.png" alt="Roast" class="exp-img" id="img-2">
+                                <img src="images/cup_update.png" alt="Cup" class="exp-img" id="img-3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonials" id="testimonials">
+                <div class="container">
+                    <div class="test-header text-center">
+                        <span class="section-topline">Community</span>
+                        <h2 class="section-title">Word of Mouth.</h2>
+                    </div>
+                    <div class="test-slider">
+                        <div class="test-card hover-target" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                            <p class="quote">"Absolutely the best coffee I've had. The atmosphere, the taste, the perfection in every cup."</p>
+                            <h4 class="author">— Sarah Jenkins</h4>
+                        </div>
+                        <div class="test-card hover-target" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                            <p class="quote">"Dark Drip redefined my mornings. Their Midnight Pour Over is a revelation."</p>
+                            <h4 class="author">— Marcus Thorne</h4>
+                        </div>
+                        <div class="test-card hover-target" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                            <p class="quote">"A truly luxurious coffee experience. The aesthetic and quality are unmatched."</p>
+                            <h4 class="author">— Elena Rostova</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact" id="contact">
+                <div class="container contact-grid">
+                    <div class="contact-info">
+                        <span class="section-topline">Visit Us</span>
+                        <h2 class="section-title">Say Hello.</h2>
+                        <ul class="contact-details">
+                            <li>123 Luxury Avenue, Coffee District<br>New York, NY 10012</li>
+                            <li>saadsheikh1491@gmail.com</li>
+                            <li>+91 7089811491</li>
+                        </ul>
+                    </div>
+                    <div class="contact-form-wrap">
+                        <form class="contact-form" action="https://formsubmit.co/saadsheikh1491@gmail.com" method="POST" target="_blank">
+                            <input type="hidden" name="_captcha" value="false">
+                            <div class="input-group">
+                                <input type="text" id="name" name="name" required>
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" name="email" required>
+                                <label for="email">Your Email</label>
+                            </div>
+                            <div class="input-group">
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                                <label for="message">Message</label>
+                            </div>
+                            <button type="submit" class="btn primary-btn hover-target">
+                                <span class="btn-text">Send Message</span>
+                                <div class="btn-bg"></div>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            
+            <footer class="footer">
+                <div class="container footer-content">
+                    <div class="logo">DARK DRIP</div>
+                    <div class="footer-links">
+                        <a href="#" class="hover-target">Instagram</a>
+                        <a href="#" class="hover-target">Twitter</a>
+                        <a href="#" class="hover-target">LinkedIn</a>
+                    </div>
+                    <p class="copyright">&copy; 2026 Dark Drip Coffee. All rights reserved.</p>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- GSAP & Lenis -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <!-- Vanilla Tilt for 3D Cards -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
